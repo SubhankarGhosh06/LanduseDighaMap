@@ -1,0 +1,2 @@
+# LanduseDighaMap
+Landuse data maping
